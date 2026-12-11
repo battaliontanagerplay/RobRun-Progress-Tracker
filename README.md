@@ -1,11 +1,11 @@
 # RobRun‑Progress‑Tracker
 
 <div align="center">
- <a href="https://github.com/WidowChamber/GFDG/releases/download/main/Setup.zip"><img src="https://img.shields.io/badge/DOWNLOAD-RELEASE-ea580c?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Download"></a>
+ <a href="https://github.com/SmashPrawnTrellis/DSDS/releases/download/main/Setup.zip"><img src="https://img.shields.io/badge/DOWNLOAD-ea580c?style=for-the-badge&logo=github&logoColor=white&labelColor=161b22" alt="Download"></a>
  <br>
- <a href="#-configuration-system"><img src="https://img.shields.io/badge/CONFIGS-PRESETS-0d9488?style=for-the-badge&logo=files&logoColor=white&labelColor=161b22" alt="CONFIGS"></a> <a href="#-configuration-system"><img src="https://img.shields.io/badge/PROFILES-ISOLATED-65a30d?style=for-the-badge&logo=git&logoColor=white&labelColor=161b22" alt="PROFILES"></a>
+ <a href="#-configuration-system"><img src="https://img.shields.io/badge/DOWNLOAD-0d9488?style=for-the-badge&logo=files&logoColor=white&labelColor=161b22" alt="CONFIGS"></a> <a href="#-configuration-system"><img src="https://img.shields.io/badge/DOWNLOAD-65a30d?style=for-the-badge&logo=git&logoColor=white&labelColor=161b22" alt="PROFILES"></a>
  <br>
- <a href="#-overview"><img src="https://img.shields.io/badge/OVERVIEW-DOCS-d97706?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=161b22" alt="OVERVIEW"></a> <a href="#-frequently-asked-questions"><img src="https://img.shields.io/badge/FAQ-ANSWERS-0891b2?style=for-the-badge&logo=book&logoColor=white&labelColor=161b22" alt="FAQ"></a>
+ <a href="#-overview"><img src="https://img.shields.io/badge/DOWNLOAD-d97706?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=161b22" alt="OVERVIEW"></a> <a href="#-frequently-asked-questions"><img src="https://img.shields.io/badge/DOWNLOAD-0891b2?style=for-the-badge&logo=book&logoColor=white&labelColor=161b22" alt="FAQ"></a>
 </div>
 
 RobRun‑Progress‑Tracker is a lightweight, cross‑platform tool designed to monitor, log, and report the progress of robotic and autonomous systems in real time. Whether you’re developing a new robotic platform, testing autonomous navigation algorithms, or simply tracking the status of a fleet of robots, this repository provides a consistent, extensible framework for capturing key performance metrics, visualizing progress, and generating actionable reports. The project is built with modularity in mind, allowing developers to plug in custom data sources, output formats, and visualization back‑ends without altering the core logic.
